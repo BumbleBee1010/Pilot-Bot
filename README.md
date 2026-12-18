@@ -1,5 +1,5 @@
 # Pilot-Bot
-An experimental slack channel/app with a nice welcome bot. Link: https://hackclub.enterprise.slack.com/archives/C0CTX77ED2A, channel is called Pilot-Bot.
+An experimental slack channel/app with a nice welcome bot. Link: https://hackclub.enterprise.slack.com/archives/C0CTX77ED2A, channel is called Pilot-Bot. The channel is public and should be joinable.
 
 <img width="1100" height="1100" alt="20261218_Pilot Bot avatar(Hack Club) 1100x1100 px dark red" src="https://github.com/user-attachments/assets/26058f82-1cff-42c2-b717-e2ff830cc165" />
 *avatar
