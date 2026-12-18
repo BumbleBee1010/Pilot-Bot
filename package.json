@@ -1,0 +1,39 @@
+{
+  "name": "bot",
+  "version": "1.0.0",
+  "description": "An experimental slack channel/app with a nice welcome bot",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BumbleBee1010/Pilot-Bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BumbleBee1010/Pilot-Bot/issues"
+  },
+  "homepage": "https://github.com/BumbleBee1010/Pilot-Bot#readme",
+  "dependencies": {
+    "@slack/bolt": "^5.2.1",
+    "dotenv": "^18.0.10"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0"
+  },
+  "type":"module"
+}
